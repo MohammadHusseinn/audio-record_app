@@ -1,0 +1,86 @@
+import 'package:flutter/src/widgets/framework.dart';
+
+class AppTranslations {
+  static Map<String, Map<String, String>> translations = {
+    'en': {
+      'audio_record': 'Audio Record',
+      'record': 'Record',  // ✅ Added this
+      'recordings': 'Recordings',  // ✅ Added this
+      'press_to_start': 'Press the button to start recording',
+      'recording': 'Recording...',
+      'tap_to_stop': 'Tap to stop',
+      'tap_to_record': 'Tap to record',
+      'recording_saved': 'Recording saved!',
+      'audio_saved': 'Audio saved!',
+      'mic_permission_denied': 'Microphone permission denied',
+      'my_recordings': 'My Recordings',
+      'no_recordings': 'No recordings yet',
+      'record_first': 'Record your first audio!',
+      'recording_num': 'Recording',
+      'transcribing': 'Transcribing...',
+      'transcription': 'Transcription:',
+      'delete_recording': 'Delete Recording?',
+      'delete_confirm': 'Are you sure you want to delete this recording?',
+      'cancel': 'Cancel',
+      'delete': 'Delete',
+      'recording_deleted': 'Recording deleted',
+      'copied_clipboard': 'Transcription copied to clipboard!',
+      'settings': 'Settings',
+      'appearance': 'APPEARANCE',
+      'light': 'Light',
+      'dark': 'Dark',
+      'language': 'LANGUAGE',
+      'english': 'English',
+      'arabic': 'العربية',
+      'about': 'ABOUT',
+      'app_version': 'App Version',
+      'developer': 'Developer',
+      'light_mode_enabled': 'Light mode enabled ✓',
+      'dark_mode_enabled': 'Dark mode enabled ✓',
+      'language_english': 'Language: English ✓',
+      'language_arabic': 'اللغة: العربية ✓',
+    },
+    'ar': {
+      'audio_record': 'تسجيل صوتي',
+      'press_to_start': 'اضغط على الزر لبدء التسجيل',
+      'recording': 'جاري التسجيل...',
+      'tap_to_stop': 'اضغط للإيقاف',
+      'tap_to_record': 'اضغط للتسجيل',
+      'recording_saved': 'تم حفظ التسجيل!',
+      'audio_saved': 'تم حفظ الصوت!',
+      'mic_permission_denied': 'تم رفض إذن الميكروفون',
+      'my_recordings': 'تسجيلاتي',
+      'no_recordings': 'لا توجد تسجيلات بعد',
+      'record_first': 'سجل أول صوت لك!',
+      'recording_num': 'التسجيل',
+      'transcribing': 'جاري التفريغ...',
+      'transcription': 'التفريغ النصي:',
+      'delete_recording': 'حذف التسجيل؟',
+      'delete_confirm': 'هل أنت متأكد من حذف هذا التسجيل؟',
+      'cancel': 'إلغاء',
+      'delete': 'حذف',
+      'recording_deleted': 'تم حذف التسجيل',
+      'copied_clipboard': 'تم نسخ النص!',
+      'settings': 'الإعدادات',
+      'appearance': 'المظهر',
+      'light': 'فاتح',
+      'dark': 'داكن',
+      'language': 'اللغة',
+      'english': 'English',
+      'arabic': 'العربية',
+      'about': 'حول',
+      'app_version': 'إصدار التطبيق',
+      'developer': 'المطور',
+      'light_mode_enabled': 'تم تفعيل الوضع الفاتح ✓',
+      'dark_mode_enabled': 'تم تفعيل الوضع الداكن ✓',
+      'language_english': 'Language: English ✓',
+      'language_arabic': 'اللغة: العربية ✓',
+    },
+  };
+
+  static String get(String key, String language) {
+    return translations[language]?[key] ?? translations['en']![key]!;
+  }
+
+  static void of(BuildContext context) {}
+}
